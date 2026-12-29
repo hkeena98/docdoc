@@ -1,1 +1,9 @@
-pymupdf
+pypdf[crypto]
+pikepdf
+lxml
+defusedxml
+beautifulsoup4
+charset-normalizer
+markdown-it-py
+striprtf
+puremagic

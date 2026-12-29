@@ -1,0 +1,25 @@
+[project]
+name = "docdoc"
+version = "0.1.dev"
+description = "A tool for documenting digital documents."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+maintainers = [{name = "Henry Keena", email = "keyedevelopment@gmail.com"}]
+requires-python = ">=3.14"
+dependencies = [
+    "pypdf[crypto]",
+    "pikepdf",
+    "lxml",
+    "defusedxml",
+    "beautifulsoup4",
+    "charset-normalizer",
+    "markdown-it-py",
+    "striprtf",
+    "puremagic"
+]
+
+[project.urls]
+Source = "https://github.com/hkeena98/docdoc"
+
+[build-system]
